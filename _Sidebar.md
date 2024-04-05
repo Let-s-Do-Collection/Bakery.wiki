@@ -4,7 +4,7 @@
 ### Blocks
   - [Wild Crops](crops)
   - [Stove](stove)
-  - [Small Cooking Pot](small_cooking_pot)
+  - [Small Cooking Pot](Cooking-Pot)
   - [Caking Station](Caking-Station)
   - [Crafting Bowl](Crafting-Bowl)
   - [Cakes](Cakes)
