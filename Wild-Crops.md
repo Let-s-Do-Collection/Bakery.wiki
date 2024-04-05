@@ -2,8 +2,12 @@ After successfully adding Bakery to your mods, you will be able to discover vari
 
 **Note:** You will not be able to find crops in chunks that have already been generated.
 
+***
+
 ### Oat
 You can primarily find oat in Plains biomes in the form of a small farmland structure. There is also a chance to find it in various village structures as well as pillager outposts, woodland mansions, or in the small Bakery structure.
+
+ <br>
 
 ### Strawberries
 These can mainly be found in temperate biomes. The spawn chance is the same in all biomes. Strawberries specifically spawn in the following biomes:
