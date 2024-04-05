@@ -2,7 +2,7 @@ The Stove is your primary crafting station for making pastries and bread. It als
 
 ***
 
-### Usage:
+### Usage
 
 The block works similarly to the already known crafting stations in Minecraft: It has 3 input slots for ingredients (top left), one input slot for a fuel source (bottom left), and one output slot (middle right). It also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
 
