@@ -1,6 +1,3 @@
-### Main
-  - [Home](wiki)
-
 ### Blocks
   - [Wild Crops](crops)
   - [Stove](stove)
