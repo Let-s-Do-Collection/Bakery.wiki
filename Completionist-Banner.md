@@ -1,12 +1,10 @@
-Das Completionist Banner wird allen Spielern vergeben, welche sämtliche Baked Goods aus der Bakery Mod hergestellt haben. 
+The Completionist Banner is awarded to all players who have crafted every Baked Good from the Bakery Mod.
 
 <br>
-
-** Note: Um die jeweiligen Advancements zu erhalten, benötigst du alle Items zur selben Zeit im Inventar
-
+** Note: To receive the respective Advancements, you need all the items in your inventory at the same time.
 <br>
 <br>
-Vielen Dank, dass du Bakery spielst! <3 
+Thank you for playing Bakery! <3
 
 <br>
 <br>
