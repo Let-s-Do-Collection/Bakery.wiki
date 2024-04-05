@@ -28,4 +28,4 @@ Here you can find some answers to the most frequently asked questions and a plai
 | Awoolanche    | For contributing PL translation                                |
 | roby1164      | For contributing IT translation                                |
 | sillymoon     | For contributing CN translation                                |
-
+| tera          | For being tera                                                 |
