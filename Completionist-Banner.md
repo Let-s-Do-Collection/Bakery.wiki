@@ -4,6 +4,7 @@ The Completionist Banner is awarded to all players who have crafted every Baked 
 ** Note: To receive the respective Advancements, you need all the items in your inventory at the same time.
 <br>
 <br>
+
 Thank you for playing Bakery! <3
 
 <br>
