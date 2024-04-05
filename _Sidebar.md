@@ -3,7 +3,7 @@
 
 ### - Blocks
   - [Wild Crops](wiki/Wild-Crops)
-  - [Stove](wiki/Stove)
+  - [Stove](wiki/stove)
   - [Small Cooking Pot](wiki/Small-Cooking-Pot)
   - [Caking Station](wiki/Caking-Station)
   - [Crafting Bowl](wiki/Crafting-Bowl)
