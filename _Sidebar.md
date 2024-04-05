@@ -2,9 +2,9 @@
   - [First Steps](wiki/First-Steps)
 
 ### - Blocks
-  - [Wild Crops](wiki/Wild-Crops)
+  - [Wild Crops](wiki/wild-crops)
   - [Stove](wiki/stove)
-  - [Small Cooking Pot](wiki/Small-Cooking-Pot)
+  - [Small Cooking Pot](wiki/small_cooking_pot)
   - [Caking Station](wiki/Caking-Station)
   - [Crafting Bowl](wiki/Crafting-Bowl)
   - [Cakes](wiki/Cakes)
