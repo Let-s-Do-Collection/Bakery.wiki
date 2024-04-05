@@ -1,5 +1,5 @@
-### Introduction
-  - [First Steps](First-Steps)
+### Main
+  - [Home](wiki)
 
 ### Blocks
   - [Wild Crops](crops)
