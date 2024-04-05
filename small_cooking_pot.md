@@ -2,7 +2,7 @@ Like the Stove, the Small Cooking Pot also resembles the crafting stations in Mi
 
 ***
 
-### Usage:
+### Usage
 
 The Small Cooking Pot has 6 input slots for ingredients (top left), one container slot (middle), one output slot (middle right), and an indicator of whether it is on a hot (lit) surface. Like the Stove, it also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
 
