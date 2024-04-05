@@ -1,0 +1,1 @@
+Hey and welcome to the Let's Do: Bakery Wiki. Here you can find basic informations about how certain Blocks, Items, Effects and much more works. This wiki refers to the latest Version of Let's Do: Bakery. 
