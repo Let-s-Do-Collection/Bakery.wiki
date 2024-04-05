@@ -10,7 +10,6 @@
   - [Cakes](Cakes)
 ### Items
   - [Storage Blocks](Storage-Blocks)
-  - [Yeast](Yeast)
   - [Completionist Banner](Completionist-Banner)
 ### Effects
   - [Stuffed](Stuffed)
