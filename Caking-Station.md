@@ -3,7 +3,7 @@ The Caking Station is mainly used to prepare cakes, cupcakes, and cookies.
 
 ***
 
-### Usage:
+### Usage
 
 The block has no interface but functions solely through direct interaction. Certain items each lead to a different result.
 
