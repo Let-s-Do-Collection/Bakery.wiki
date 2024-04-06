@@ -1,10 +1,10 @@
 ### Blocks
-  - [Wild Crops](blocks#crops)
-  - [Stove](blocks#stove)
-  - [Small Cooking Pot](blocks#Cooking-Pot)
-  - [Caking Station](blocks#Caking-Station)
-  - [Crafting Bowl](blocks#Crafting-Bowl)
-  - [Cakes](blocks#Cakes)
+  - [Wild Crops](Blocks#Wild-Crops)
+  - [Stove](Blocks#Stove)
+  - [Small Cooking Pot](Blocks#Small-Cooking-Pot)
+  - [Caking Station](Blocks#Caking-Station)
+  - [Crafting Bowl](Blocks#Crafting-Bowl)
+  - [Cakes](Blocks#Cakes)
 ### Items
   - [Storage Blocks](Storage-Blocks)
   - [Completionist Banner](Completionist-Banner)
