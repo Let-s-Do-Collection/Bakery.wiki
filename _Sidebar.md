@@ -9,7 +9,7 @@
   - [Storage Blocks](Items#Storage-Blocks)
   - [Completionist Banner](Items#Completionist-Banner)
 ### Effects
-  - [Stuffed](Stuffed)
-  - [Sugar Rush](Sugar-Rush)
+  - [Stuffed](Effects#Stuffed)
+  - [Sugar Rush](Effects#Sweets)
 ### Troubleshooting
   - [Misc](faq)
