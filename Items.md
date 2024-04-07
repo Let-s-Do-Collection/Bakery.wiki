@@ -1,7 +1,7 @@
 ### Storage Blocks
 <img src="https://imgur.com/2LtRfl6.png" alt="hops" align="left" width="50" height="50" style="margin-right:20px;">
 
-Storage Blocks serve not only to decorate and enhance your builds but also as tiny storage options for bread, cakes, and other items.***
+Storage Blocks serve not only to decorate and enhance your builds but also as tiny storage options for bread, cakes, and other items.
 
 The variations range from cake stands to trays to wall displays.
 
@@ -21,6 +21,30 @@ Right-click on an occupied space to remove the respective item.
 <div align="center">
 <img src="https://imgur.com/XTZ85UW.png" alt="display" width="500"/>
 </div>
+
+***
+
+### Dough
+<img src="https://imgur.com/dIh4zl8.png" alt="dough" align="left" width="50" height="50" style="margin-right:20px;">
+
+There are three different Doughs to craft: Dough, Sweet Dough, Cake Dough.
+
+<br>
+
+All of them have a different purpose: 
+* Cake Dough is mostly for being used at the Caking Station - you can craft Cakes, Cookies and Cupcakes out of it. It's made out of Wheat, Sugar, Milk and Eggs.
+* Sweet Dough is mostly being used for... yea - sweets. It's made out of Wheat, Sugar, Water and Eggs. 
+* Dough is your to go Dough for Bread. It's made out of Wheat, Yeast, Water and Sugar.
+
+Doughs are crafted by using the crafting Bowl. 
+
+<p align="center">
+  <img src="https://imgur.com/B8U8e7A.png" alt="dough" width="100" height="100" style="margin-right:20px;">
+  <img src="https://imgur.com/NENQTbV.png" alt="dough" width="100" height="100" style="margin-right:20px;">
+  <img src="https://imgur.com/w2T1q71.png" alt="dough" width="100" height="100" style="margin-right:20px;">
+
+</p>
+<br>
 
 ***
 
