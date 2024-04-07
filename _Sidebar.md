@@ -6,10 +6,9 @@
   - [Crafting Bowl](Blocks#Crafting-Bowl)
   - [Cakes](Blocks#Cakes)
 ### Items
-  - [Storage Blocks](Items#Storage-Blocks)
+  - [Storage](Items#Storage-Blocks)
+  - [Dough](Items#Dough)
   - [Completionist Banner](Items#Completionist-Banner)
 ### Effects
   - [Stuffed](Effects#Stuffed)
   - [Sugar Rush](Effects#Sweets)
-### Troubleshooting
-  - [Misc](faq)
