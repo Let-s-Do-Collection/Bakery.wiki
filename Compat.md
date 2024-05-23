@@ -8,7 +8,7 @@ These versions require the [Let's Do] Farm&Charm mod as a dependency since it se
 
 Notable differences introduced in the Compat version include:
 
-* **Small Cooking Pot**: Now capable of processing recipes from Candlelight, Farm&Charm, and Brewery. Although the pot is small, which speeds up the processing time, the output is consistently limited to one.
+* **Small Cooking Pot**: Now capable of processing recipes from Candlelight, Farm&Charm, and Brewery. Although the pot is small, which speeds up the processing time, the output is consistently limited to one. You can also hang it on a Tool Rack now. 
 
 * **Ovens**: All ovens and their variations have been removed. The Main Oven is now available in Farm&Charm, with variations found in Candlelight.
 
