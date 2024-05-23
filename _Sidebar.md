@@ -1,3 +1,5 @@
+### Farm&Charm Compat
+  - [Changes between Versions](Compat#Changes)
 ### Blocks
   - [Wild Crops](Blocks#Wild-Crops)
   - [Stove](Blocks#Stove)
