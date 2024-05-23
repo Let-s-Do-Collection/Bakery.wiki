@@ -2,6 +2,8 @@
 
 This section is designed to clarify the differences between the two Bakery versions. This only pertains to the 1.20.1 versions.
 
+**Please Note:** If you wan't to continue Bakery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
+
 <br>
 
 Initially, it was merely the idea of a single mod focused on food processing. Gradually, more were added until it became a medium-sized series. Although there was always compatibility between the various mods, it never reached the extent where everything made sense and could truly grow together—this is where the Farm&Charm Compat versions come in.
