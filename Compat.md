@@ -2,6 +2,8 @@
 
 This section is designed to clarify the differences between the two Bakery versions. This only pertains to the 1.20.1 versions.
 
+<br>
+
 **Please Note:** If you wan't to continue Bakery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
 
 <br>
