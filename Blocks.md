@@ -25,7 +25,7 @@ These can mainly be found in temperate biomes. The spawn chance is the same in a
 
 <br>
 
-**Note:** Strawberries will also spawn in modded biomes as long as their using the respective biome tags.
+**Note:** Strawberries will also spawn in modded biomes as long as they use the respective biome tags.
 
 ***
 
@@ -80,9 +80,10 @@ The starting product to begin the manufacturing process is always a Cake Dough. 
 
 Now you have the following options:
 
-Use Jam to make a cake
-Use a knife to cut the raw cake batter and then process it into cupcakes with Jam
-Use a knife first and then a Rolling Pin to cut and roll the raw cake batter and then process it into cookies with Jam
+* Use Jam to make a cake.
+* Use a knife to cut the raw cake batter and then process it into cupcakes with Jam.
+* Use a knife first and then a Rolling Pin to cut and roll the raw cake batter and then process it into cookies with Jam.
+
 Upon completion, you can dismantle and pick up the respective end product.
 
 ***
