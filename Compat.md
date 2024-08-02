@@ -4,7 +4,7 @@ This section is designed to clarify the differences between the two Bakery versi
 
 <br>
 
-**Please Note:** If you wan't to continue Bakery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
+**Please Note:** If you want to continue Bakery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
 
 <br>
 
